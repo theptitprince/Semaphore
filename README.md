@@ -121,6 +121,8 @@ et la radio sur l'autre.
 
 ## 4. Le scanner CB
 
+![Le scanner CB : bandes C, D et E surveillées, canaux actifs allumés, écoute du canal 33 en USB](docs/captures/scanner_cb.png)
+
 - **Tous les canaux d'un coup** : la clé voit 2 MHz à la fois, les 40 canaux de la bande légale
   (26,965 – 27,405 MHz) sont donc surveillés en même temps, sans balayage. Les bandes A à F des postes
   « 240 canaux » se cochent dans le panneau de droite ; les « inf » sont en bleu, les « sup » en orange.
@@ -132,6 +134,12 @@ et la radio sur l'autre.
 - **Squelch** : le son est coupé quand le canal se tait.
 - **Panorama** : toute la bande CB en cascade, sans filtre de détection, pour voir ce qui passe — y
   compris hors des canaux. Avec une seule clé le son est coupé pendant ce temps.
+
+| La fenêtre du signal (ici une BLU haute) | Le panorama de toute la bande CB |
+|---|---|
+| ![Spectre et cascade du canal écouté, modulation reconnue USB](docs/captures/scanner_cb_signal.png) | ![Cascade de toute la bande CB, des bandes A à F](docs/captures/scanner_cb_panorama.png) |
+
+*Captures prises en mode simulation (`--simu`).*
 
 ---
 
@@ -153,6 +161,10 @@ et la radio sur l'autre.
 
 Il balaye **en permanence toutes les fréquences permises par les clés branchées** (24 à 1766 MHz pour
 les clés courantes) et dresse la liste de **ce qu'il y a dans les airs**, sans rien écouter.
+
+![Le scanner large bande : carte de toute la bande avec la position des deux clés, zoom sur la bande FM, liste des émissions par catégorie](docs/captures/scanner_large_bande.png)
+
+*Capture prise en mode simulation, avec deux clés.*
 
 - **Le partage entre clés** : la plage est découpée en tranches de 1,8 MHz ; chaque clé libre prend la
   tranche la plus anciennement lue parmi celles que son **antenne** reçoit le mieux. Des clés

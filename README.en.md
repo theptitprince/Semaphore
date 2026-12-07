@@ -123,6 +123,8 @@ radio on the other.
 
 ## 4. The CB scanner
 
+![The CB scanner: bands C, D and E watched, active channels lit, listening to channel 33 in USB](docs/captures/scanner_cb.png)
+
 - **All channels at once**: the dongle sees 2 MHz at a time, so the 40 channels of the legal band
   (26.965 – 27.405 MHz) are watched simultaneously, without sweeping. The A to F bands of "240-channel"
   radios are ticked in the right-hand panel; the lower ones are blue, the upper ones orange.
@@ -134,6 +136,12 @@ radio on the other.
 - **Squelch**: audio is muted while the channel is silent.
 - **Panorama**: the whole CB band as a waterfall, without detection filters, to see everything on the
   air — including off-channel signals. With a single dongle, audio is muted meanwhile.
+
+| The signal window (here upper sideband) | The panorama of the whole CB band |
+|---|---|
+| ![Spectrum and waterfall of the channel being heard, modulation recognised as USB](docs/captures/scanner_cb_signal.png) | ![Waterfall of the whole CB band, bands A to F](docs/captures/scanner_cb_panorama.png) |
+
+*Screenshots taken in simulation mode (`--simu`).*
 
 ---
 
@@ -155,6 +163,10 @@ radio on the other.
 
 It **continuously sweeps every frequency the plugged-in dongles can receive** (24 to 1766 MHz for
 common dongles) and builds the list of **what is on the air**, without listening to anything.
+
+![The wideband scanner: map of the whole band with the position of both dongles, zoom on the FM band, transmissions listed by category](docs/captures/scanner_large_bande.png)
+
+*Screenshot taken in simulation mode, with two dongles.*
 
 - **Sharing between dongles**: the range is cut into 1.8 MHz slices; each free dongle takes the slice
   read longest ago among those its **antenna** receives best. Identical dongles split the band (half a
