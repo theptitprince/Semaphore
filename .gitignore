@@ -1,0 +1,15 @@
+# Fichiers de test : jamais publiés
+tests/
+test_*.py
+
+# Sauvegardes de la mémoire des clés (propres à votre matériel)
+sauvegardes/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Données produites par les programmes
+*.sqlite

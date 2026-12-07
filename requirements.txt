@@ -1,0 +1,5 @@
+numpy
+scipy
+PySide6
+sounddevice
+pyrtlsdr[lib]
